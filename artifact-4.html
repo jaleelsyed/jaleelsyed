@@ -56,7 +56,7 @@
 <header>
   <h1>Jaleel Syed</h1>
   <p class="role">Senior Software Engineer &middot; M.S. Artificial Intelligence student, Indiana Wesleyan University</p>
-  <nav><a href="index.html">Home</a><a href="index.html#audience">Audience</a><a href="index.html#artifacts">Artifacts</a><a href="artifact-1.html">Artifact 1</a><a href="artifact-2.html">Artifact 2</a><a href="artifact-3.html">Artifact 3</a><a href="artifact-4.html" class="on">Artifact 4</a></nav>
+  <nav><a href="index.html">Home</a><a href="index.html#audience">Audience</a><a href="index.html#artifacts">Artifacts</a><a href="artifact-1.html">Artifact 1</a><a href="artifact-2.html">Artifact 2</a><a href="artifact-3.html">Artifact 3</a><a href="artifact-4.html" class="on">Artifact 4</a><a href="artifact-5.html">Artifact 5</a></nav>
 </header>
 <section>
 <article id="artifact-4">
@@ -75,6 +75,19 @@
       <tr><td><strong>3. Bias and scaling</strong></td><td>What the label really measures, proxies, error rates by group, local pilot, appeals</td></tr>
       <tr><td><strong>4. Sharing sensitive data</strong></td><td>Federated learning and its limits, governance agreement, validation at each site</td></tr>
     </table>
+    <div class="slides">
+      <figure class="shot"><a href="checklist-page-1.jpg"><img src="checklist-page-1.jpg" alt="Page 1 of the ML Data Readiness Checklist, with four sections of checks and an evidence column"></a><figcaption>Figure 1. Page 1, the checklist with its evidence column.</figcaption></figure>
+      <figure class="shot"><a href="checklist-page-2.jpg"><img src="checklist-page-2.jpg" alt="Page 2 of the checklist, showing the four checkpoints, three worked examples, red flags and a sign-off box"></a><figcaption>Figure 2. Page 2, checkpoints, worked examples, red flags, and sign-off.</figcaption></figure>
+    </div>
+    <p class="meta">Click a page to see it full size.</p>
+    <h4>When to Use It Again</h4>
+    <p>This isn't a one-time gate. Data changes after a model goes live, so I'd run the checklist again:</p>
+    <ul>
+      <li>Every time the model is retrained on new data</li>
+      <li>Whenever a data source changes, such as a new hospital, region, or form</li>
+      <li>At least once a quarter for any model in production, with error rates checked by group each time</li>
+      <li>Right away if monitoring shows accuracy dropping for any group</li>
+    </ul>
     <p class="dl"><a href="ML-Data-Readiness-Checklist-Jaleel-Syed.pdf">Download the checklist (PDF)</a></p>
 
     <h4>Objective</h4>
@@ -87,6 +100,8 @@
       <li>Grouped them by stage, from first look at the data to sharing it with a partner.</li>
       <li>Cut each item down to one line and added a short "why" under each section so the reason is clear.</li>
       <li>Added an evidence column, the checkpoint flow, worked examples, red flags, and a sign-off box so it works as a real project tool, kept in the same black-and-white style as the rest of my portfolio.</li>
+      <li>After peer feedback asked for more visuals, I added previews of both pages so visitors can see the checklist without opening the PDF.</li>
+      <li>Added a "When to Use It Again" section after a classmate pointed out that data quality needs to be rechecked as data sources change.</li>
     </ul>
 
     <h4>Tools and Technologies Used</h4>
@@ -106,7 +121,7 @@
     </div>
   </article>
 </section>
-<div class="pager"><a href="artifact-3.html">&larr; Artifact 3</a><a href="index.html#artifacts">All artifacts &rarr;</a></div>
+<div class="pager"><a href="artifact-3.html">&larr; Artifact 3</a><a href="artifact-5.html">Artifact 5 &rarr;</a></div>
 <footer>&copy; 2026 Jaleel Syed &middot; Built for AIML-500 at Indiana Wesleyan University</footer>
 </div>
 </body>
